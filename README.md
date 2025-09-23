@@ -15,7 +15,7 @@
 <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
   
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Software%20Engineer;Interested%20about%20Flutter%20&%20Mobile%20Applecation;&font=Fira%20Code&center=true&width=440&height=45&color=0df3f3&vCenter=true&size=22"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Software%20Engineer;Interested%20about%20Flutter%20and%20Mobile%20App;&font=Fira%20Code&center=true&width=440&height=45&color=0df3f3&vCenter=true&size=22"></a>
 </p> 
 
 
