@@ -12,60 +12,42 @@
 
 ## Who I am
 
-I’m **Marwan Tamer Elhebishy**, an **Electronic & Software Engineer**. My background is in Electronic Engineering, with an Embedded Systems focus, and my work reaches from microcontrollers and firmware to connected services and polished applications.
+I’m **Marwan Tamer Elhebishy**, an **Electronic & Software Engineer** with a background in Electronic Engineering and an Embedded Systems focus. I work across hardware and software: from microcontroller drivers and firmware to connected services, mobile apps, desktop software, and web experiences.
 
-I enjoy understanding a system end to end: how the hardware behaves, how its software should respond, how data moves, and how to make the finished product intuitive for the person using it. I build across **embedded systems, IoT, mobile, desktop, and web**—choosing the tools and architecture that fit the problem.
+I enjoy understanding the whole system—how electronics behave, how software responds, how data moves, and how the final product feels to use. My goal is to make each layer fit together into something dependable and useful.
 
-## Engineering range
+## My engineering range
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Electronics & Embedded Systems</h3>
-      <p>Electronics fundamentals, digital systems, microcontroller interfacing, firmware, and low-level drivers.</p>
-      <p><code>C</code> <code>C++</code> <code>PIC</code> <code>ESP32</code> <code>Arduino</code></p>
-      <p>Sensor and actuator integration · device control · hardware/software interfaces</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Software Engineering</h3>
-      <p>Maintainable application architecture, clear module boundaries, state and data flow, API integration, and testable business logic.</p>
-      <p><code>Dart</code> <code>Python</code> <code>JavaScript</code> <code>Clean Architecture</code> <code>SOLID</code></p>
-      <p>BLoC/Cubit · Provider · Repository pattern · dependency injection · routing</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Mobile, Desktop & Web</h3>
-      <p>Cross-platform applications and responsive interfaces with Flutter and Dart, from mobile experiences to Windows desktop software and web apps.</p>
-      <p>Responsive UI · dashboards · forms and workflows · platform-aware layouts</p>
-      <p>Arabic/English localization · right-to-left (RTL) interfaces</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>IoT, Connectivity & Data</h3>
-      <p>Connecting devices, services, data, and user interfaces into one reliable system.</p>
-      <p>Wi-Fi · WebSockets · REST APIs · real-time telemetry · device control</p>
-      <p>Firebase · Firestore · Supabase · SQLite · local-first and offline data</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/engineering-map.svg" alt="Electronics and embedded systems · software engineering · mobile, desktop and web · IoT, connectivity and data" width="100%" />
+</p>
 
-## Tools & practices
+### 🟠 Electronics & embedded systems
 
-- **Application development:** Flutter, Dart, Android, Windows, web, responsive design, localization, navigation, and UI state management.
-- **Embedded & IoT:** C/C++, PIC and ESP32 microcontrollers, Arduino, peripheral drivers, sensors, actuators, and firmware-to-app communication.
-- **Services & storage:** REST and AI API integrations, Firebase Authentication, Cloud Firestore, Supabase, SQLite, and local persistence.
-- **Engineering quality:** Clean Architecture, SOLID, modular design, validation, error handling, and unit, widget, and integration testing.
-- **Product delivery:** desktop packaging, app configuration, Arabic PDF generation and printing, and version control with Git.
+Digital electronics, microcontroller interfacing, firmware and low-level drivers. I work with **C/C++**, **PIC**, **ESP32**, and **Arduino**, including sensor and actuator integration and device control.
 
-## How I work
+### 🔷 Software engineering & architecture
 
-- I think across the whole system, from electronic signals and device constraints to data flow and the user experience.
-- I value clear architecture, explicit communication contracts, predictable state, and useful failure handling.
-- I design for the people and conditions around the software, including Arabic language, RTL layouts, and offline use.
+**Dart, Python, JavaScript, C, and C++**. Modular application design, Clean Architecture, SOLID principles, BLoC/Cubit, Provider, repositories, dependency injection, routing, state management, API integration, and testable business logic.
+
+### 🟣 Mobile, desktop & web applications
+
+Cross-platform applications with **Flutter and Dart** for mobile, Windows desktop, and web. Responsive layouts, dashboards, authentication flows, localization, **Arabic and English**, and **RTL** interfaces.
+
+### 🟢 IoT, APIs & data
+
+Device-to-app communication, Wi-Fi, **WebSockets**, REST and AI service APIs, real-time telemetry, and control interfaces. **Firebase Authentication, Cloud Firestore, Supabase, SQLite**, local persistence, and offline-first workflows.
+
+## From idea to a dependable product
+
+- **Integration:** connect electronics, firmware, APIs, data, and user interfaces into one coherent system.
+- **Quality:** use clear boundaries, validation, explicit state, useful error handling, and unit, widget, and integration tests.
+- **Product fit:** account for real devices, different screen sizes, language, reading direction, and intermittent connectivity.
+- **Delivery:** configure and package mobile and desktop apps, and build print-ready documents with PDF generation and printing.
 
 <div align="center">
   <br />
-  <strong>Building useful software means understanding everything it connects.</strong>
+  <strong>Electronics in the real world. Software that brings it all together.</strong>
   <br /><br />
   <a href="https://github.com/Marwan4444">GitHub</a>
   &nbsp;·&nbsp;

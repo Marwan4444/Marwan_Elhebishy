@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-labelledby="title desc">
+  <title id="title">Marwan Elhebishy engineering disciplines</title>
+  <desc id="desc">Four colorful cards for electronics and embedded systems, software engineering, cross-platform application development, and IoT connectivity and data.</desc>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10162c"/>
+      <stop offset="1" stop-color="#111024"/>
+    </linearGradient>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb14b"/>
+      <stop offset="1" stop-color="#ff6b72"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#44e8d2"/>
+      <stop offset="1" stop-color="#4b96ff"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#aa76ff"/>
+      <stop offset="1" stop-color="#ff64c5"/>
+    </linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9ee69"/>
+      <stop offset="1" stop-color="#36ddbc"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="280" rx="24" fill="url(#wash)" stroke="#7181bd" stroke-opacity=".38"/>
+
+  <!-- Electronics & embedded -->
+  <g transform="translate(14 14)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="283" height="254" rx="20" fill="#171c31" stroke="url(#c1)" stroke-opacity=".7"/>
+    <circle cx="242" cy="44" r="40" fill="#ffb14b" opacity=".08"/>
+    <g transform="translate(224 24)" fill="none" stroke="url(#c1)" stroke-width="2.5" stroke-linecap="round">
+      <rect x="0" y="0" width="36" height="36" rx="8"/>
+      <path d="M-8 8h8m-8 10h8m-8 10h8m36-20h8m-8 10h8m-8 10h8M8-8v8m10-8v8m10-8v8M8 36v8m10-8v8m10-8v8"/>
+    </g>
+    <text x="20" y="40" fill="#ffbb6c" font-family="Consolas, monospace" font-size="11" letter-spacing="1.5">01 / ELECTRONICS</text>
+    <text x="20" y="91" fill="#f4f5ff" font-size="21" font-weight="700">Electronics &amp;</text>
+    <text x="20" y="117" fill="#f4f5ff" font-size="21" font-weight="700">Embedded Systems</text>
+    <path d="M20 140h240" stroke="#fff" stroke-opacity=".1"/>
+    <text x="20" y="171" fill="#ffcf91" font-family="Consolas, monospace" font-size="13">C · C++ · PIC · ESP32</text>
+    <text x="20" y="198" fill="#b9c1dc" font-size="13">Drivers · sensors · actuators</text>
+    <text x="20" y="222" fill="#b9c1dc" font-size="13">Digital systems · interfacing</text>
+  </g>
+
+  <!-- Software engineering -->
+  <g transform="translate(309 14)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="283" height="254" rx="20" fill="#171c31" stroke="url(#c2)" stroke-opacity=".7"/>
+    <circle cx="242" cy="44" r="40" fill="#4bafff" opacity=".08"/>
+    <g transform="translate(221 26)" fill="none" stroke="url(#c2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m13 4-12 17 12 17M35 4l12 17-12 17M29 0l-9 42"/>
+    </g>
+    <text x="20" y="40" fill="#75e7e2" font-family="Consolas, monospace" font-size="11" letter-spacing="1.5">02 / ENGINEERING</text>
+    <text x="20" y="91" fill="#f4f5ff" font-size="21" font-weight="700">Software Design</text>
+    <text x="20" y="117" fill="#f4f5ff" font-size="21" font-weight="700">&amp; Architecture</text>
+    <path d="M20 140h240" stroke="#fff" stroke-opacity=".1"/>
+    <text x="20" y="171" fill="#8ee8f4" font-family="Consolas, monospace" font-size="13">Dart · Python · JavaScript</text>
+    <text x="20" y="198" fill="#b9c1dc" font-size="13">Clean Architecture · SOLID</text>
+    <text x="20" y="222" fill="#b9c1dc" font-size="13">BLoC · APIs · testing</text>
+  </g>
+
+  <!-- Cross-platform applications -->
+  <g transform="translate(604 14)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="283" height="254" rx="20" fill="#171c31" stroke="url(#c3)" stroke-opacity=".7"/>
+    <circle cx="242" cy="44" r="40" fill="#c374ff" opacity=".09"/>
+    <g transform="translate(219 23)" fill="none" stroke="url(#c3)" stroke-width="2.5" stroke-linejoin="round">
+      <rect x="0" y="0" width="27" height="43" rx="6"/>
+      <path d="M8 36h11M33 8h22v28H33zM39 41h10"/>
+    </g>
+    <text x="20" y="40" fill="#d7a2ff" font-family="Consolas, monospace" font-size="11" letter-spacing="1.5">03 / APPLICATIONS</text>
+    <text x="20" y="91" fill="#f4f5ff" font-size="21" font-weight="700">Mobile · Desktop</text>
+    <text x="20" y="117" fill="#f4f5ff" font-size="21" font-weight="700">&amp; Web</text>
+    <path d="M20 140h240" stroke="#fff" stroke-opacity=".1"/>
+    <text x="20" y="171" fill="#dfb4ff" font-family="Consolas, monospace" font-size="13">Flutter · Dart</text>
+    <text x="20" y="198" fill="#b9c1dc" font-size="13">Responsive apps &amp; dashboards</text>
+    <text x="20" y="222" fill="#b9c1dc" font-size="13">Arabic · English · RTL</text>
+  </g>
+
+  <!-- IoT, connectivity and data -->
+  <g transform="translate(899 14)" font-family="Segoe UI, Arial, sans-serif">
+    <rect width="283" height="254" rx="20" fill="#171c31" stroke="url(#c4)" stroke-opacity=".7"/>
+    <circle cx="242" cy="44" r="40" fill="#9de86f" opacity=".08"/>
+    <g transform="translate(219 25)" fill="none" stroke="url(#c4)" stroke-width="2.5">
+      <circle cx="6" cy="20" r="5"/><circle cx="35" cy="3" r="5"/><circle cx="35" cy="37" r="5"/><circle cx="57" cy="20" r="5"/>
+      <path d="m11 17 19-11M11 23l19 11m10-28 12 11M40 34l12-11"/>
+    </g>
+    <text x="20" y="40" fill="#c5ef83" font-family="Consolas, monospace" font-size="11" letter-spacing="1.5">04 / CONNECTIVITY</text>
+    <text x="20" y="91" fill="#f4f5ff" font-size="21" font-weight="700">IoT, Services</text>
+    <text x="20" y="117" fill="#f4f5ff" font-size="21" font-weight="700">&amp; Data</text>
+    <path d="M20 140h240" stroke="#fff" stroke-opacity=".1"/>
+    <text x="20" y="171" fill="#c5ef83" font-family="Consolas, monospace" font-size="13">Wi-Fi · WebSockets · REST</text>
+    <text x="20" y="198" fill="#b9c1dc" font-size="13">Firebase · Firestore · Supabase</text>
+    <text x="20" y="222" fill="#b9c1dc" font-size="13">SQLite · offline-first data</text>
+  </g>
+</svg>
